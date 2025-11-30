@@ -1,0 +1,5 @@
+{
+  "name": "Modify Scale - ASO & Image Editor",
+  "description": "A powerful image manipulation tool powered by Gemini 3.0 Pro & 2.5 Flash. Features direct image editing, ASO Screenshot Architect, and configurable generation settings.",
+  "requestFramePermissions": []
+}
